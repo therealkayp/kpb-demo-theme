@@ -1,0 +1,18 @@
+<?php
+// === template-parts/contact-form.php ===
+?>
+<section class="contact-section animate-on-scroll">
+  <h2>Contact Us</h2>
+  <form action="#" method="post" class="contact-form">
+    <div class="form-group">
+      <input type="text" name="name" placeholder="Your Name" required>
+    </div>
+    <div class="form-group">
+      <input type="email" name="email" placeholder="Your Email" required>
+    </div>
+    <div class="form-group">
+      <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+    </div>
+    <button type="submit" class="contact-btn">Send Message</button>
+  </form>
+</section>
